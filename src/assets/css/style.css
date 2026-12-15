@@ -1828,6 +1828,19 @@ a {
 }
 
 /* カレンダー上の一言案内 */
+/* コース予約時間（冬季を主表示、通常期は小さく併記） */
+.course-times__label {
+  font-weight: bold;
+  color: #404170;
+}
+
+.course-times__sub {
+  margin-top: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: normal;
+  color: #777;
+}
+
 .calendar-notice {
   margin: 1rem 0 0.5rem;
   font-size: 14px;
